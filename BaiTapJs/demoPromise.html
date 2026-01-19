@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Promise</title>
+</head>
+<body>
+    <script>
+        // Tạo một Promise
+        const myPromise = new Promise((resolve, reject)=>{
+            let condition = false; // giá trị dùng để test Promise
+            if(condition){
+                resolve("Đã thành công!");
+            }else{
+                reject("Đã thất bại!");
+            }
+        });
+        // Sử dụng Promise
+        // cách 1 : Sử dụng .then() và .catch()
+        myPromise.then((success)=>{
+            console.log("kết quả của Promise sử dụng .then(): " + success);
+        }).catch((error)=>{
+            console.log("kết quả của Promise sử dụng .catch(): " + error);
+        });
+
+        // 2. Promise chain
+        const myPromiseChain = new Promise((resolve, reject)=>{
+           resolve();
+           reject();
+        });
+
+        myPromiseChain
+            .then(()=>{
+                console.log("Bước 1: Promise đã được giải quyết.");
+                return "Dữ liệu từ bước 1";
+            }).then((dataFromStep1)=>{
+                console.log("Bước 2: Nhận được -" + dataFromStep1);
+                return "Dữ liệu từ bước 2";
+            }).then((dataFromStep2)=>{
+                console.log("Bước 3: Nhận được -" + dataFromStep2);
+            }).catch((error)=>{
+                console.log("Xảy ra lỗi: " + error);
+            });
+
+        // 3. Sử dụng Promise với fetch API
+        fetch('https://jsonplaceholder.typicode.com/posts/1')
+            .then(response => response.json())
+            .then(data => {
+                console.log("Dữ liệu nhận được từ fetch API:", data);
+            })
+            .catch(error => {
+                console.log("Lỗi khi lấy dữ liệu từ fetch API:", error);
+            });
+    </script>
+</body>
+</html>
