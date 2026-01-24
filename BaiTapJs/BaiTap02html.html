@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>So sanh BMI</h3>
+    <input type="text" id="name1" placeholder="Nhap ten 1" style="margin-bottom: 10px;">
+    <input  name="" id="hight1" placeholder="Nhap chieu cao (m)" style="margin-bottom: 10px;">
+    <input  name="" id="weight1" placeholder="Nhap can nang (kg)" style="margin-bottom: 10px;">
+    <br>
+    <input type="text" id="name2" placeholder="Nhap ten 2" style="margin-bottom: 10px;" >
+    <input  name="" id="hight2" placeholder="Nhap chieu cao (m)" style="margin-bottom: 10px;">
+    <input  name="" id="weight2" placeholder="Nhap can nang (kg)" style="margin-bottom: 10px;">
+    <br>
+    <button onclick="soSanhBMI()">Tinh BMI</button>
+    <script>
+        var BMI1, h1, w1, BMI2, h2, w2, name1, name2;
+        // var BMI, h, w;
+        function soSanhBMI(){
+            name1 = document.getElementById("name1").value;
+            h1 = document.getElementById("hight1").value;
+            w1 = document.getElementById("weight1").value;
+            BMI1 = w1 / (h1 * h1);
+
+            name2 = document.getElementById("name2").value;
+            h2 = document.getElementById("hight2").value;
+            w2 = document.getElementById("weight2").value;
+            BMI2 = w2 / (h2 * h2);
+
+            var markHigherBMI = BMI1 > BMI2 ? true : false;
+            if(markHigherBMI){
+                alert (name1 + " BMI is higher than " + name2);
+            }else if(BMI1 < BMI2){
+                alert (name2 + " BMI is higher than " + name1);
+            }else{
+                alert (name1 + " and " + name2 + " have the same BMI: " + BMI1);
+            }
+        }
+    </script>
+</body>
+</html>

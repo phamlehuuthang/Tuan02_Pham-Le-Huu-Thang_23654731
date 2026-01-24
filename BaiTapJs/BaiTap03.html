@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3 style="margin-bottom: 10px;">So Sanh Diem Giua 2 doi</h3>
+    <div>
+        <h4>Lan 1</h4>
+        <div>
+            <h5>Dolphins</h5>
+            <input type="text" id="dolphin1" placeholder="Nhap diem tran 1" style="margin-bottom: 10px;">
+            <input type="text" id="dolphin2" placeholder="Nhap diem tran 2" style="margin-bottom: 10px;">
+            <input type="text" id="dolphin3" placeholder="Nhap diem tran 3" style="margin-bottom: 10px;">
+        </div>
+
+        <div>
+            <h5>Koalas</h5>
+            <input type="text" id="koala1" placeholder="Nhap diem tran 1" style="margin-bottom: 10px;">
+            <input type="text" id="koala2" placeholder="Nhap diem tran 2" style="margin-bottom: 10px;">
+            <input type="text" id="koala3" placeholder="Nhap diem tran 3" style="margin-bottom: 10px;">
+        </div>
+
+        <button onclick="soSanhDiem()">So sanh diem</button>
+    </div>
+
+    <div>
+        <h4>Bonus 1</h4>
+        <div>
+            <h5>Dolphins</h5>
+            <input type="text" id="dolphinBonus1" placeholder="Nhap diem tran 1" style="margin-bottom: 10px;">
+            <input type="text" id="dolphinBonus2" placeholder="Nhap diem tran 2" style="margin-bottom: 10px;">
+            <input type="text" id="dolphinBonus3" placeholder="Nhap diem tran 3" style="margin-bottom: 10px;">
+        </div>
+
+        <div>
+            <h5>Koalas</h5>
+            <input type="text" id="koalaBonus1" placeholder="Nhap diem tran 1" style="margin-bottom: 10px;">
+            <input type="text" id="koalaBonus2" placeholder="Nhap diem tran 2" style="margin-bottom: 10px;">
+            <input type="text" id="koalaBonus3" placeholder="Nhap diem tran 3" style="margin-bottom: 10px;">
+        </div>
+
+        <button onclick="soSanhDiemBonus1()">So sanh diem Bonus 1</button>
+    </div>
+
+    <div>
+        <h4>Bonus 2</h4>
+        <div>
+            <h5>Dolphins</h5>
+            <input type="text" id="dolphinBonus2_1" placeholder="Nhap diem tran 1" style="margin-bottom: 10px;">
+            <input type="text" id="dolphinBonus2_2" placeholder="Nhap diem tran 2" style="margin-bottom: 10px;">
+            <input type="text" id="dolphinBonus2_3" placeholder="Nhap diem tran 3" style="margin-bottom: 10px;">
+        </div>
+
+        <div>
+            <h5>Koalas</h5>
+            <input type="text" id="koalaBonus2_1" placeholder="Nhap diem tran 1" style="margin-bottom: 10px;">
+            <input type="text" id="koalaBonus2_2" placeholder="Nhap diem tran 2" style="margin-bottom: 10px;">
+            <input type="text" id="koalaBonus2_3" placeholder="Nhap diem tran 3" style="margin-bottom: 10px;">
+        </div>
+
+        <button onclick="soSanhDiemBonus2()">So sanh diem Bonus 2</button>
+    </div>
+
+    <script>
+        var dolphinScore1, dolphinScore2, dolphinScore3, koalaScore1, koalaScore2, koalaScore3;
+        var dolphinAvg, koalaAvg;
+
+        function soSanhDiem(){
+                dolphinScore1 = Number(document.getElementById("dolphin1").value);
+                dolphinScore2 = Number(document.getElementById("dolphin2").value);
+                dolphinScore3 = Number(document.getElementById("dolphin3").value);
+                dolphinAvg = (dolphinScore1 + dolphinScore2 + dolphinScore3) / 3;
+
+                koalaScore1 = Number(document.getElementById("koala1").value);
+                koalaScore2 = Number(document.getElementById("koala2").value);
+                koalaScore3 = Number(document.getElementById("koala3").value);
+            koalaAvg = (koalaScore1 + koalaScore2 + koalaScore3) / 3;
+
+            if(dolphinAvg > koalaAvg){
+                console.log("Dolphins win the trophy with an average score of " + dolphinAvg);
+            }else if(koalaAvg > dolphinAvg){
+                console.log("Koalas win the trophy with an average score of " + koalaAvg);
+            }else{
+                console.log("Both teams have the same average score of " + dolphinAvg);
+            }
+        }
+
+        function soSanhDiemBonus1(){
+                dolphinScore1 = Number(document.getElementById("dolphinBonus1").value);
+                dolphinScore2 = Number(document.getElementById("dolphinBonus2").value);
+                dolphinScore3 = Number(document.getElementById("dolphinBonus3").value);
+                dolphinAvg = (dolphinScore1 + dolphinScore2 + dolphinScore3) / 3;
+
+                koalaScore1 = Number(document.getElementById("koalaBonus1").value);
+                koalaScore2 = Number(document.getElementById("koalaBonus2").value);
+                koalaScore3 = Number(document.getElementById("koalaBonus3").value);
+            koalaAvg = (koalaScore1 + koalaScore2 + koalaScore3) / 3;
+
+            if(dolphinAvg >= 100 || koalaAvg >= 100){
+                if(dolphinAvg > koalaAvg){
+                    console.log("Dolphins win the trophy with an average score of " + dolphinAvg);
+                }else if(koalaAvg > dolphinAvg){
+                    console.log("Koalas win the trophy with an average score of " + koalaAvg);
+                }else{
+                    console.log("Both teams have the same average score of " + dolphinAvg);
+                }
+            }else{
+                console.log("No team wins the trophy as neither team has reached the minimum average score of 100");
+            }
+        }
+
+        function soSanhDiemBonus2(){
+                dolphinScore1 = Number(document.getElementById("dolphinBonus2_1").value);
+                dolphinScore2 = Number(document.getElementById("dolphinBonus2_2").value);
+                dolphinScore3 = Number(document.getElementById("dolphinBonus2_3").value);
+                dolphinAvg = (dolphinScore1 + dolphinScore2 + dolphinScore3) / 3;
+
+                koalaScore1 = Number(document.getElementById("koalaBonus2_1").value);
+                koalaScore2 = Number(document.getElementById("koalaBonus2_2").value);
+                koalaScore3 = Number(document.getElementById("koalaBonus2_3").value);
+            koalaAvg = (koalaScore1 + koalaScore2 + koalaScore3) / 3;
+
+            if(dolphinAvg >= 100 || koalaAvg >= 100){
+                if(dolphinAvg > koalaAvg && dolphinAvg >= 100){
+                    console.log("Dolphins win the trophy with an average score of " + dolphinAvg);
+                }else if(koalaAvg > dolphinAvg && koalaAvg >= 100){
+                    console.log("Koalas win the trophy with an average score of " + koalaAvg);
+                }else if(dolphinAvg === koalaAvg && dolphinAvg >= 100 && koalaAvg >= 100){
+                    console.log("Both teams have the same average score of " + dolphinAvg);
+                }else{
+                    console.log("No team wins the trophy as neither team has reached the minimum average score of 100");
+                }
+            }else{
+                console.log("No team wins the trophy as neither team has reached the minimum average score of 100");
+            }
+        }
+    </script>
+
+</body>
+</html>
