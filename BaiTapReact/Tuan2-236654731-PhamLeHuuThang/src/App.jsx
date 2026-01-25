@@ -16,17 +16,18 @@ function App() {
   return (
     // 3. Áp dụng themeColor vào style của div bao ngoài cùng
     <div style={{ 
-      backgroundColor: themeColor, 
-      minheight: '100%', 
-      transition: 'all 0.4s ease', // Hiệu ứng đổi màu mượt mà
-      padding: '50px',
-      textAlign: 'center'
+        backgroundColor: themeColor,
+        minHeight: '100vh',
+        width: '100%',
+        transition: 'all 0.4s ease',
+        padding: '50px',
+        textAlign: 'center'
     }}>
       <h1 style={{ color: themeColor === '#ffffff' ? '#000' : '#fff' }}>
-        Click để đổi màu nền trang web!
+        Click để đổi màu nền trang web
       </h1>
 
-      <div style={{ display: 'flex', gap: '15px', justifyContent: 'center' }}>
+      <div style={{ display: 'flex', gap: '15px' , justifyContent: 'center', alignContent: 'center'}}>
         
         <Button type="primary" onClick={() => setThemeColor(colors.primary)}>
           Xanh Dương
