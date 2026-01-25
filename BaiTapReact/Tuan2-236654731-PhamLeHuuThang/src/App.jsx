@@ -2,6 +2,7 @@
 import Button from './components/Button/Button'
 import Alert from './components/Alert/Alert';
 import LoginForm from './components/LoginForm/LoginForm';
+import ProductList from './components/ProductList/ProductList';
 import './App.css'
 
 function App() {
@@ -57,7 +58,10 @@ function App() {
       {/* <Alert /> */}
 
       {/* Bài 4: Login Form hiện thị/ẩn khi click nút đóng */}
-      <LoginForm />
+      {/* <LoginForm /> */}
+
+      {/* Bài 5 Card */}
+      <ProductList />
     </>
   );
 }
