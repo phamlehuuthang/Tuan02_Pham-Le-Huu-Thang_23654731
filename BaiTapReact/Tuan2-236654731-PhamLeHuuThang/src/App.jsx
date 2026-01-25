@@ -1,6 +1,7 @@
 
 import Button from './components/Button/Button'
 import Alert from './components/Alert/Alert';
+import LoginForm from './components/LoginForm/LoginForm';
 import './App.css'
 
 function App() {
@@ -53,7 +54,10 @@ function App() {
 
     <>
       {/* Bài 3: Alert hiện thị theo type được chọn */}
-      <Alert />
+      {/* <Alert /> */}
+
+      {/* Bài 4: Login Form hiện thị/ẩn khi click nút đóng */}
+      <LoginForm />
     </>
   );
 }

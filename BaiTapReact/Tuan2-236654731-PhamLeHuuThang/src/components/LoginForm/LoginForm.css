@@ -1,0 +1,71 @@
+.login-container {
+    position: fixed; /* Sử dụng fixed để luôn hiển thị ở góc dưới bên phải */
+    inset: 0; /* Thiết lập khoảng cách từ tất cả các cạnh */
+    background: rgba(0, 0, 0, 0.5); /* Màu nền mờ */
+    display: flex; /* Sử dụng flexbox để căn giữa */
+    justify-content: center; /* Căn giữa theo chiều ngang */
+    align-items: center; /* Căn giữa theo chiều dọc */
+    z-index: 1000; /* Đảm bảo nó nằm trên các phần tử khác */
+}
+
+.login-box {
+    background: white; /* Màu nền của hộp đăng nhập */
+    padding: 20px; /* Khoảng cách bên trong hộp */
+    border-radius: 10px; /* Bo tròn góc hộp */
+    box-shadow: 0, 4px, 8px, rgba(0, 0, 0, 0.2); /* Đổ bóng cho hộp */
+    width: 300px; /* Chiều rộng cố định cho hộp */
+    display: flex;
+    flex-direction: column; /* Sắp xếp các phần tử con theo cột */
+    gap: 15px; /* Khoảng cách giữa các phần tử con */
+    cursor: pointer; /* Thay đổi con trỏ khi hover */
+}
+
+.login-box h2 {
+    margin: 0 0 15px 0; /* Khoảng cách dưới tiêu đề */
+    text-align: center; /* Căn giữa tiêu đề */
+    color: #333; /* Màu chữ tiêu đề */
+}
+
+.login-box input {
+    padding: 10px; /* Khoảng cách bên trong ô nhập liệu */
+    border: 1px solid #ccc; /* Viền ô nhập liệu */
+    border-radius: 5px; /* Bo tròn góc ô nhập liệu */
+    font-size: 16px; /* Kích thước chữ trong ô nhập liệu */
+    transition: 0.3s; /* Hiệu ứng chuyển đổi khi focus */
+}
+
+.login-box input:focus {
+    border-color: #646cff; /* Thay đổi màu viền khi focus */
+    box-shadow: 0 0 5px #646cffaa; /* Đổ bóng khi focus */
+    outline: none; /* Loại bỏ viền mặc định khi focus */
+}
+
+.login-box button {
+    padding: 10px; /* Khoảng cách bên trong nút */
+    background-color: #646cff; /* Màu nền nút */
+    color: white; /* Màu chữ nút */
+    border: none; /* Loại bỏ viền nút */
+    border-radius: 5px; /* Bo tròn góc nút */
+    font-size: 16px; /* Kích thước chữ trên nút */
+    cursor: pointer; /* Thay đổi con trỏ khi hover */
+    transition: background-color 0.3s; /* Hiệu ứng chuyển đổi màu nền */
+}
+
+.login-box button:hover {
+    background-color: #535bf2; /* Thay đổi màu nền khi hover */
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease; /* Hiệu ứng mờ dần khi xuất hiện */
+}
+
+@keyframes fadeIn{
+  from {
+    opacity: 0;
+    transform: translateY(-10px); /* Dịch chuyển lên trên khi bắt đầu */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0); /* Vị trí cuối cùng */
+  }
+}
