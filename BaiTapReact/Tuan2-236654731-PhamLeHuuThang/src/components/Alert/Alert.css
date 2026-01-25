@@ -1,0 +1,40 @@
+.alert-container {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.buttons button {
+    margin: 5px; /* Thêm khoảng cách giữa các nút */
+    padding: 10px 20px; /* Tăng kích thước nút*/
+    font-size: 16px; /* Tăng kích thước chữ trên nút */
+    border-radius: 5px; /* Bo tròn góc nút */
+    cursor: pointer; /* Thay đổi con trỏ khi hover */
+}
+
+.alert {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    border: 2px solid transparent; /* Thêm viền cho alert */
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    border-color: #28a745;
+}
+
+.alert-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-color: #dc3545;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    color: #856404;
+    border-color: #ffc107;
+}
+
